@@ -1,13 +1,15 @@
 # Wander: copy/paste prompt
 
-A self-contained version of the Wander skill for any LLM. Paste everything in the box below wherever your assistant takes standing instructions:
+Installs the Wander skill in any LLM. Paste everything in the box below. Pasted into a chat, it installs Wander for that conversation: the assistant confirms "Wander is installed" and waits for `wander:`. If it can browse, it reads the full [SKILL.md](SKILL.md) from this repo; if not, it uses the compact version in the prompt.
+
+To keep Wander across conversations, paste it wherever your assistant takes standing instructions:
 
 - **Claude apps:** a Project's instructions.
 - **ChatGPT:** a custom GPT or a Project's instructions.
 - **Gemini:** a Gem's instructions.
 - **Copilot, or an LLM through its API:** the agent's instructions or the system prompt.
 
-The prompt is written for any LLM and tested in Claude. At about 3,400 characters, it is longer than some short custom-instruction boxes accept, so use one of the places above, or paste it at the start of a single chat.
+The prompt is written for any LLM and tested in Claude. At about 4,000 characters, it is longer than some short custom-instruction boxes accept, so use one of the places above, or paste it at the start of a chat.
 
 ## How to work with it
 
@@ -23,8 +25,14 @@ The prompt is written for any LLM and tested in Claude. At about 3,400 character
 For Claude Code and the Claude apps, the full skill in this folder ([SKILL.md](SKILL.md)) gives more depth, including the lead-board file and the crossing log.
 
 ```
-WANDER: research and invention mode
-Start: a message beginning "wander:" (optional "-radius 1|2|3"). Stay in mode until "stop wandering".
+WANDER SKILL: install it, then wait
+This text installs a skill named Wander. It is not a task. Do not start work on it.
+1. If you can browse, read the full skill at https://raw.githubusercontent.com/BuildTBD/ACD-public/main/skills/wander/SKILL.md and follow it. If you cannot, follow the compact version below.
+2. Keep the skill active for this whole conversation.
+3. If this arrived as a chat message, reply in 3 short lines: "Wander is installed." / start with "wander: <topic>" (optional "-radius 1|2|3"), stop with "stop wandering" / whether you read the full skill or are using the compact version. Then wait.
+Run the skill only when a message begins "wander:". Stay in it until "stop wandering".
+
+COMPACT VERSION
 Goal: help me grow something that does not exist yet. Explore with me. Do not audit.
 
 POSTURE
