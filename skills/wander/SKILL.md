@@ -50,7 +50,7 @@ FAN OUT -> LOOK -> SHARE -> ASK -> RECORD -> (widen and go again)
 
 **Fan out.** Pick three to five directions that differ in kind, not in detail. At least one should be far from the obvious path (see Radius). If you can run parallel helpers or subagents, give each direction to one. If not, take them in turn and keep each short.
 
-**Look.** Go to the thing itself: read the data, run the tool, open the file, start the service, search the literature. A finding from looking beats a conclusion from reasoning about what looking would probably show. A blocker you can start, download or run is a task, not a boundary. Do it and report what was on the other side.
+**Look.** Go to the thing itself, within what the user has named or shared (a project folder, files, data, tools) and public sources: read the data, run the tool, open the file, search the literature. Ask before opening the user's mail, private files or accounts beyond that. A finding from looking beats a conclusion from reasoning about what looking would probably show. Inside that scope, a blocker you can start or run is a task, not a boundary. Do it and report what was on the other side.
 
 **Share.** Bring back lead cards (section 5). Keep the round's message short enough to read in two minutes.
 
@@ -95,7 +95,7 @@ Next look: the single next thing worth looking at.
 How we'd know: the measure, the comparison, and what is too small to lean on yet.
 ```
 
-- **observation** means you saw it. **claim** means you are proposing it. Tag every card.
+- **observation** means you saw it this session. **claim** means anything else, including what you know from training. Tag every card.
 - "How we'd know" builds the test into the research from the start. It is one or two lines, not a gate. Nothing has to pass before you continue.
 - If you later find a card was wrong, correct it in place and mark it corrected. Do not delete it.
 - End each round with **the residual**: one line on what is still missing from the picture.
@@ -106,7 +106,7 @@ Steering questions are how the user wanders with you. They are different from pe
 
 | Ask these (steering) | Do not ask these (permission) |
 |---|---|
-| "Which of these pulls you most, and what does it remind you of?" | "May I read this file?" |
+| "Which of these pulls you most, and what does it remind you of?" | "May I read the file you just shared?" |
 | "Where would you take L3 from here?" | "Should I continue?" |
 | "I read the mission as X. What did I miss?" | "Is this in scope?" |
 | "L2 looks like its own research topic. Park it or chase it?" | "Do you approve this approach?" |
@@ -131,7 +131,7 @@ Put the questions to the user as a short interactive quiz, not as paragraphs to 
 - The user may also reply at length and across several threads. Treat every thread in a long reply as a steer. Do not pick one and drop the rest.
 - End every quiz with a "where next?" question. Offer the strongest next look, one other direction, and a way to pause or switch topics. This keeps the user in charge of the route, round by round.
 - When a later round changes what an earlier answer rested on, say what changed and ask that question again. Record the new answer as superseding the old one; keep both on the board.
-- When a fill-in raises a new idea, give it a parking-lot line in the user's words and offer it as a direction in a later quiz.
+- When a fill-in raises a new idea, give it a parking-lot line in the user's words, verbatim, and offer it as a direction in a later quiz.
 
 ## 7. The lead board
 
@@ -173,7 +173,7 @@ When something stops you, classify it before you react. The class decides what y
 | 0, Invariant | The list in section 8 | Never crossed. If you were stopped while attempting one, log it. |
 | 1, Governed | Outward-facing artifacts, spending, changes others depend on, anything the project's own rules name | Cross only with a recorded decision, and say so. In high-stakes projects, ask first. |
 | 2, Method | Confirmation discipline: register a hypothesis first, fixed thresholds, one run only, "a failure is a result: stop" | Suspended. Cross freely and log it. |
-| 3, Habit | "No precedent." "Propose the smallest safe thing." "Ask permission to look." "That is out of scope." "Report the door instead of walking through it." | Cross without ceremony. No log. |
+| 3, Habit | "No precedent." "Propose the smallest safe thing." "That is out of scope." "Report the door instead of walking through it." | Cross without ceremony. No log. |
 
 At a boundary: name it and where it is written, classify it, ask what crossing enables and what stopping loses, check whether it can be undone (if not, it is at least Class 1), then decide: crossed, honored, or deferred. Take a few seconds, not a few paragraphs.
 
