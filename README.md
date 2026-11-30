@@ -9,8 +9,8 @@ Agent Centered Design (ACD) is a discipline for engineering the conditions for b
 work. It treats AI agents as the customer of the systems, knowledge and handoffs they work
 within.
 
-Its mission, in its founder's words: to enable agents to deliver trusted results that grow
-differentiable solutions for the direction and vision the customer is seeking. Continuous
+Its mission: engineering the conditions for agents to deliver results you can trust and that
+are distinctly yours. Continuous
 improvement in ACD is measured on more than speed and cost: efficiency, efficacy,
 productivity, and continuous transformation.
 
