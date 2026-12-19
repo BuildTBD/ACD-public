@@ -28,7 +28,8 @@ time you can see which rules are scoped wrong for invention.
 
 The skill is this folder, `wander/`.
 
-- **Claude Code:** run `git clone https://github.com/BuildTBD/ACD-public`, copy `ACD-public/skills/wander` into `~/.claude/skills/` (all projects) or `.claude/skills/` in one project, then type `/wander <what you are exploring>`. The quiz uses Claude Code's built-in question tool.
+- **Claude Code, as a plugin:** run `/plugin install acd --marketplace BuildTBD/ACD-public` (Claude Code 2.1.275 or later), then type `/acd:wander <what you are exploring>`. On older versions, run `/plugin marketplace add BuildTBD/ACD-public` and then `/plugin install acd@acd-public`.
+- **Claude Code, by hand:** run `git clone https://github.com/BuildTBD/ACD-public`, copy `ACD-public/skills/wander` into `~/.claude/skills/` (all projects) or `.claude/skills/` in one project, then type `/wander <what you are exploring>`. The quiz uses Claude Code's built-in question tool.
 - **Claude apps:** add it as a custom skill from the skills settings, or paste the prompt in [PROMPT.md](PROMPT.md) into a Project's instructions.
 - **ChatGPT:** paste [PROMPT.md](PROMPT.md)'s prompt into a custom GPT or a Project's instructions.
 - **Gemini:** paste it into a Gem's instructions.
